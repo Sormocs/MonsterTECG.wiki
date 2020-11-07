@@ -1,1 +1,3 @@
 Primero tenemos la GUI, donde se le da la opción al usuario la opción de ser host o guest, luego de ello tenemos sus respectivas GUI, donde podrán accerder al historial de partidas, tendrán la opción de empezar o unirse al juego respectivamente, una vez ahí se crearan 2 clientes y un servidor, el cual será quien reciba y mande la información a los clientes, realizando así la comunicación por sockets, una vez el "host" mandé pasará por el server directamente al "guest" y viceversa. Una vez llegué información al cliente se ejecutará y posteriormente dicho cliente esperará a que el usuario elija una carta para mandarla al server y luego al cliente.
+
+![](https://github.com/Sormocs/MonsterTECG/blob/main/Diagramas/Diagrama%20de%20Arquitectura.png)
