@@ -1,0 +1,1 @@
+![](https://github.com/Sormocs/MonsterTECG/blob/main/Diagramas/UML%20Proyecto%201.png)
