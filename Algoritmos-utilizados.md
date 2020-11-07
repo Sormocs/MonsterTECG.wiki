@@ -1,0 +1,10 @@
+Protocolo cliente-servidor: El cliente siempre enviará el mensaje de una forma en concreto la cual será "OBJETO#JUGADOR#VIDA#MANA#TURNO#AFECTA", dicha forma está pensada para enviar varios datos en un solo mensaje, el cual costa de "OBJETO", el cual será la carta que el el rival usó, "JUGADOR" es quien envía la información, sea "guest" o "host", "VIDA" y "MANA" son respectivamente la vida y el mana rival, "TURNO" el turno en el que se encuentra sea true o false y "AFECTA" y para verificar si tiene que aplicar el efecto o no. Dicho cliente y servidor están configurados para recibir y mandar mensajes de esta manera utilizando la función ".plit" para separar cada información que se recibe. Sobre la formación del mensaje, los datos se convierten a String y de ahí se concatenan separador por un #.
+
+Detector de cartas: El cliente detecta a quien le afectará la carta, al rival, al propio jugador o a ambos, si dicha carta se juega para el beneficio del propio jugador detecta que dicha carta se ejecutará en el mismo cliente o si es para el rival, la enviará para ejecutarla. En el caso de que sea para ambos primero se ejecutará en el mismo cliente luego de eso si tiene efecto, solo enviará la información del contrario enviará la carta para poder ejecutarla en el rival.
+
+Rellenar el deck de forma aleatoria: Primero el programa elegirá de que tipo será la carta con la cual rellenará el deck, luego seleccionará el nombre de la carta al azar para rellenar el deck con un JsonNode, así durante 20 dentro de un ciclo for.
+
+Cartas de Ataque: Dichas cartas, entraran a una un método de la clase "minions" donde se llamará a un método con respecto a la carta para la ejecución con respecto si afecta con la vida propia, rival o un ataque simple. Todos los métodos recalculan la vida con el daño que se tiene que hacer, lo retornaran para aplicarle el cambio del daño a la vida propia.
+
+Cartas spells y secrets: Entraran en un método para verificar a cual método se tendrá que llamar para la ejecución de dicha de carta para cambiar atributos de la clase cliente o para enviar mensajes con acciones al otro cliente.
+
